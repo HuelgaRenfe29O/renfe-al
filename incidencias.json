@@ -1,6 +1,60 @@
 {
   "entity": [
     {
+      "texto": "#MadC4a #MadC4b Debido a una incidencia en la infraestructura en la estación de la Universidad-Cantoblanco, los trenes sufren demoras, detenciones y pueden ver modificado su recorrido habitual.",
+      "lineas": [
+        "C4",
+        "C4",
+        "C4A",
+        "C4A",
+        "C4B",
+        "C4B"
+      ],
+      "estaciones": [
+        "de la Universidad-Cantoblanco"
+      ]
+    },
+    {
+      "texto": "#MadC5 Debido a una incidencia en un tren de la estación de Parque Polvoranca, los trenes sufren demoras, detenciones y pueden ver modificado su recorrido habitual.",
+      "lineas": [
+        "C5",
+        "C5",
+        "C5",
+        "C5"
+      ],
+      "estaciones": [
+        "de Parque Polvoranca"
+      ]
+    },
+    {
+      "texto": "#MadC7 #MadC8a #MadC8b #MadC10 Debido a una incidencia en un tren de mercancías entre las estaciones de Pitis y Pinar de las Rozas, los trenes sufren demoras, detenciones y pueden ver modificado su recorrido habitual. C-7:Trenes procedentes de Alcalá de Henares inician y finalizan su recorrido en la estación de Chamartín. Asimismo, trenes procedentes de Príncipe Pío inician y finalizan su recorrido en la estación de Las Rozas. C-8a / C-8b: Trenes procedentes de El Escorial y Cercedilla inician y finalizan su recorrido en la estación de Chamartín. ",
+      "lineas": [
+        "C7",
+        "C7",
+        "C7",
+        "C7",
+        "C7",
+        "C7",
+        "C10",
+        "C10",
+        "C10",
+        "C10",
+        "C10"
+      ],
+      "estaciones": [
+        "de Chamartín",
+        "de Las Rozas",
+        "de Chamartín",
+        "las estaciones de Pitis",
+        "Pinar de las Rozas"
+      ]
+    },
+    {
+      "texto": "ASCENSOR Nº 2 DE LA ESTACION DE POZUELO ESTA FUERA DE SERVICIO.VIA 2 SENTIDO VILLALBA.",
+      "lineas": [],
+      "estaciones": []
+    },
+    {
       "texto": "ASCENSOR 6 CON ACCESO A PASARELA - GRAN VIA SE ENCUENTRA FUERA DE SERVICIO.",
       "lineas": [],
       "estaciones": []
@@ -12,6 +66,13 @@
         "C9"
       ],
       "estaciones": []
+    },
+    {
+      "texto": "Ascensor 2 de la estación de Zarzaquemada con acceso desde el vestíbulo a la calle Roncal, se encuentra fuera de servicio.",
+      "lineas": [],
+      "estaciones": [
+        "de Zarzaquemada con acceso desde el vestíbulo a la calle Roncal"
+      ]
     },
     {
       "texto": "Ascensor de la estación Zarzaquemada, con acceso a vía 1, sentido Móstoles-El Soto. Se encuentra fuera de servicio.",
@@ -49,87 +110,10 @@
       ]
     },
     {
-      "texto": "Línea C-4   \r\n\r\nTren circular con salida a las 10:00h y con destino SEVILLA SANTA JUSTA, no presta servicio.   \r\n\r\nViajeros encaminados a la siguiente circulación con salida de SEVILLA SANTA JUSTA a las 10:30 horas. ",
-      "lineas": [
-        "C4"
-      ],
-      "estaciones": []
-    },
-    {
-      "texto": "Línea C-4 \r\n\r\nTren circular con salida a las 09:30h con destino SEVILLA SANTA JUSTA, efectuará su salida con unos minutos de demora. \r\n\r\nSentimos las molestias. ",
-      "lineas": [
-        "C4"
-      ],
-      "estaciones": []
-    },
-    {
-      "texto": "Línea C-1  \r\n\r\nViajeros del tren con salida de UTRERA a las 9:38h y con destino LORA DEL RÍO, deben realizar un TRANSBORDO en la estación de SEVILLA SANTA JUSTA, a las 10:12h. Sigan las indicaciones del personal de Renfe, por favor.\r\n\r\nSentimos las molestias. ",
-      "lineas": [
-        "C1",
-        "C1"
-      ],
-      "estaciones": [
-        "de SEVILLA SANTA JUSTA"
-      ]
-    },
-    {
-      "texto": "Línea C-2  \r\n\r\nTren con salida a las 08:12h de la estación de SEVILLA SANTA JUSTA y con destino CARTUJA, efectúa dicha salida con 16 minutos de demora. \r\n\r\nSentimos las molestias. ",
-      "lineas": [
-        "C2",
-        "C2"
-      ],
-      "estaciones": [
-        "de SEVILLA SANTA JUSTA y con destino CARTUJA"
-      ]
-    },
-    {
-      "texto": "Línea C-2  \r\n\r\nTren con salida a las 08:12h de la estación de SEVILLA SANTA JUSTA y con destino CARTUJA, efectuará su salida con unos minutos de demora. \r\n\r\nSentimos las molestias. ",
-      "lineas": [
-        "C2",
-        "C2"
-      ],
-      "estaciones": [
-        "de SEVILLA SANTA JUSTA y con destino CARTUJA"
-      ]
-    },
-    {
-      "texto": " Línea C-4  \r\n\r\nTren circular con salida a las 07:57h y con destino SEVILLA SANTA JUSTA, no presta servicio.  \r\n\r\nViajeros encaminados a la siguiente circulación con salida de SEVILLA SANTA JUSTA a las 8:29 horas. ",
-      "lineas": [
-        "C4"
-      ],
-      "estaciones": []
-    },
-    {
-      "texto": "Línea C-4 \r\n\r\nTren circular con salida a las 06:52h y con destino SEVILLA SANTA JUSTA circula con una demora aproximada de 16 minutos a su paso por la estación de PALACIO DE CONGRESOS.\r\n\r\nLimitaciones de velocidad.",
-      "lineas": [
-        "C4"
-      ],
-      "estaciones": [
-        "de PALACIO DE CONGRESOS"
-      ]
-    },
-    {
       "texto": "Actualmente, por motivos técnicos, el ascensor de la vía 2 de la estación de Bellavista se encuentra fuera de servicio. Si tiene Movilidad Reducida y origen o destino en esta estación, contacte a través de los puntos de información en estaciones, máquinas auto venta o en el 954 485 672. Disculpe las molestias.",
       "lineas": [],
       "estaciones": [
         "de Bellavista se encuentra fuera de servicio"
-      ]
-    },
-    {
-      "texto": "ATENCIÓN Línea C3: \r\nPor obras de mejora en la infraestructura y para los trenes con origen/destino Madrid:  \r\nSe establece un Plan Alternativo de Transporte por carretera entre las estaciones de Los Rosales y Cazalla-Constantina. \r\nEntre Los Rosales y Sevilla Santa Justa el recorrido se realiza con trenes de la línea C1.  \r\n(Consulta nuevos horarios por obras en canales oficiales y App). Gracias por tu comprensión. ",
-      "lineas": [
-        "C3",
-        "C3",
-        "C3",
-        "C3",
-        "C3",
-        "C3"
-      ],
-      "estaciones": [
-        "las estaciones de Los Rosales",
-        "Cazalla-Constantina",
-        "Los Rosales",
-        "Sevilla Santa Justa el recorrido se realiza con trenes de la línea C"
       ]
     },
     {
@@ -143,6 +127,13 @@
         "C3"
       ],
       "estaciones": []
+    },
+    {
+      "texto": "Actualmente, por motivos técnicos, el ascensor de la vía 2 de la estación de El Cañamo se encuentra fuera de servicio. Si tiene Movilidad Reducida y origen o destino en esta estación, contacte a través de los puntos de información en estaciones, máquinas auto venta o en el 954 485 672. Disculpe las molestias.",
+      "lineas": [],
+      "estaciones": [
+        "de El Cañamo se encuentra fuera de servicio"
+      ]
     },
     {
       "texto": "Actualmente, por motivos técnicos, el ascensor del vestíbulo de la estación de San Jeronimo se encuentra fuera de servicio. Si tiene Movilidad Reducida y origen o destino en esta estación, contacte a través de los puntos de información en estaciones, máquinas auto venta o en el 954 485 672. Disculpe las molestias",
@@ -188,20 +179,6 @@
       ]
     },
     {
-      "texto": "Renfe Cercanías Málaga informa que la estación Los Boliches no es accesible temporalmente para PMR por avería de ascensor. Rogamos disculpen las molestias. ",
-      "lineas": [
-        "C1",
-        "C1",
-        "C2",
-        "C2",
-        "C2",
-        "C2"
-      ],
-      "estaciones": [
-        "Los Boliches no es accesible temporalmente para PMR por avería de ascensor"
-      ]
-    },
-    {
       "texto": "Renfe Cercanías Málaga informa que el andén 1 de la estación de Guadalhorce no es accesible temporalmente para PMR por avería de ascensor. Rogamos disculpen las molestias. ",
       "lineas": [
         "C1",
@@ -240,41 +217,27 @@
       ]
     },
     {
-      "texto": "Línea C6. Tren con salida prevista a las 9:20h de la estación de Castelló con destino València Nord, circula por Burriana con 15 minutos de retraso. Afectación tren anterior.",
+      "texto": "#AVISO# Línea C1 # Debido a la incidencia entre Gandía y Xeraco, los trenes inician y finalizan su recorrido en Xeraco. Se establece servicio de transporte alternativo por carretera entre Gandía y Xeraco.",
       "lineas": [
-        "C6",
-        "C6",
-        "C6",
-        "C6",
-        "C6",
-        "C6"
+        "C1",
+        "C1"
       ],
       "estaciones": [
-        "de Castelló con destino Val"
+        "Gandía",
+        "Xeraco",
+        "Gandía",
+        "Xeraco"
       ]
     },
     {
-      "texto": "Línea C3. Tren con salida prevista a las 10:45h de la estación de València Font de Sant Lluís con destino Buñol, hoy no circula. Alteración del orden público.\r\n\r\nSe establece servicio de transporte alternativo por carretera.",
+      "texto": "#AVISO# Línea C1 # A causa de una avería de la infraestructura entre Gandia y Xeraco, la circulación se encuentra interrumpida entre estas estaciones. Técnicos trabajan para solucionarlo. Continuaremos informando.",
       "lineas": [
-        "C3",
-        "C3",
-        "C3",
-        "C3",
-        "C3",
-        "C3",
-        "C3",
-        "C3",
-        "C3"
+        "C1",
+        "C1"
       ],
       "estaciones": [
-        "de Val"
-      ]
-    },
-    {
-      "texto": "Ascensor de la estación de Sueca, sentido València de vía 2, se encuentra fuera de servicio. Disculpen las molestias.",
-      "lineas": [],
-      "estaciones": [
-        "de Sueca"
+        "Gandia",
+        "Xeraco"
       ]
     },
     {
@@ -386,25 +349,22 @@
       "estaciones": []
     },
     {
-      "texto": "Línea C1. Tren con salida prevista a las 09:10h de la estación de Alacant-Terminal con destino Murcia del Carmen, circula por Callosa Segura con un retraso aproximado de 15 minutos. Gestión de tráfico ferroviario.",
+      "texto": "Línea C1. Tren con salida prevista a las 6:30h de la estación de Alacant Terminal con destino Murcia del Carmen, circula por San Isidro-Albatera-Catral con 19 minutos de retraso. Gestión de tráfico ferroviario.",
       "lineas": [
         "C1",
         "C1"
       ],
       "estaciones": [
-        "de Alacant-Terminal con destino Murcia del Carmen"
+        "de Alacant Terminal con destino Murcia del Carmen"
       ]
     },
     {
-      "texto": "Línea C3. Tren con salida prevista a las 10:02h de la estación de San Vicent Centre, con destino Alacant-Terminal, efectúa su salida con un retraso de 16 minutos. Incidencia operativa.",
+      "texto": "Este tren circula con una demora aproximada de 20 minutos debido tiempo perdido por trafico ferroviario. Ten en cuenta que este tiempo puede variar a lo largo del trayecto. Disculpa las molestias.",
       "lineas": [
-        "C3",
-        "C3",
-        "C3"
+        "C1",
+        "C1"
       ],
-      "estaciones": [
-        "de San Vicent Centre"
-      ]
+      "estaciones": []
     },
     {
       "texto": "Plan alternativo de transporte para la Línea C2 de Cercanías por obras de Adif en la Región de Murcia. Consulte Horarios: https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/avisos/plan-alternativo-transporte-derovadp-obras-adif-ave-region-murcia",
@@ -418,27 +378,19 @@
       "estaciones": []
     },
     {
-      "texto": "Circulación con demoras que pueden superar los 20 minutos debido a una incidencia en la infraestructura en Mollet-Sant Fost. Los trenes de esta línea inician y finalizan su recorrido en Mollet-Sant Fost.",
+      "texto": "Tren 78632 Granollers Centre 06:32 h - Martorell C. 07:13 h realizará su trayecto mediante un servicio alternativo por carretera por causas operativas.",
       "lineas": [],
       "estaciones": []
     },
     {
-      "texto": "Circulación con demoras que pueden superar los 15 minutos debido a una incidencia operativa en Montcada Bifurcació, ya resuelta.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Circulación con demoras que pueden superar los 20 minutos debido a una incidencia en la infraestructura en Mollet-Sant Fost.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Por las obras de Adif en el entorno de Montcada, la circulación de las líneas R2 Nord y R2 queda interrumpida entre Sant Andreu y Mollet Sant Fost del 5 al 14 de diciembre. Se establece un servicio alternativo por carretera entre ambas estaciones, con servicios directos y con parada en las estaciones intermedias.",
+      "texto": "Circulación interrumpida entre Vilanova i la Geltrú y Gavà por obras en la estación de Castelldefels del 15 al 21 de diciembre. Servicio alternativo por carretera con autobuses directos y con paradas entre Vilanova i la Geltrú y El Prat de Llobregat.",
       "lineas": [],
       "estaciones": [
-        "las estaciones intermedias",
-        "Sant Andreu",
-        "Mollet Sant Fost del"
+        "de Castelldefels del",
+        "Vilanova i la Geltrú",
+        "Gav",
+        "Vilanova i la Geltrú",
+        "El Prat de Llobregat"
       ]
     },
     {
@@ -450,16 +402,18 @@
       ]
     },
     {
-      "texto": "Por obras de Adif en el entorno de Castelldefels, del 12 de noviembre al 14 de diciembre se modifica temporalmente el servicio de la línea R2. Los trenes Granollers Centre - Castelldefels iniciarán y finalizarán su recorrido en Gavà.",
-      "lineas": [],
-      "estaciones": [
-        "- Castelldefels iniciarán",
-        "finalizarán su recorrido en Gav"
-      ]
-    },
-    {
       "texto": "Circulación ferroviaria entre La Garriga - Puigcerdà/La Tor de Querol. Servicio alternativo por carretera entre Fabra i Puig - La Garriga. Servicio complementario por carretera entre La Garriga - Puigcerdà/La Tor de Querol.",
       "lineas": [],
+      "estaciones": []
+    },
+    {
+      "texto": "#BilboAldiriakC1 Azpiegituran izandako matxura baten ondorioz. Trenek 30-45 minutuko atzerapenarekin ibiltzen ari dira. #BilboAldiriakC2 Azpiegituran izandako matxura baten ondorioz. Trenek 20-30 minutuko atzerapenarekin ibiltzen ari dira. // #BilbaoC1 Debido a un incidencia en la infraestructura. Los trenes sufren demoras de 30-45 minutos. #BilbaoC2 Debido a un incidencia en la infraestructura. Los trenes sufren demoras de 20-30 minutos.",
+      "lineas": [
+        "C1",
+        "C1",
+        "C2",
+        "C2"
+      ],
       "estaciones": []
     },
     {
@@ -607,6 +561,29 @@
       ]
     },
     {
+      "texto": "#DonostiaAldiriakC1  Irungo geltokitik 06:36an irtengo den trenak ez du zerbitzurik prestatuko, Beasaingo geltokitik 08:05an irtengo den trenak ez du zerbitzurik prestatuko,  arrazoi eraginkorrak direla eta. // #SanSebastianC1  El tren con origen en la estación de Irun y salida a las 06:36h no presta servicio,  el tren con origen en la estación de Beasain y salida a las 08:05h no presta servicio, debido a causas operativas.\r\n",
+      "lineas": [
+        "C1",
+        "C1",
+        "C1",
+        "C1"
+      ],
+      "estaciones": [
+        "de Irun y salida a las",
+        "de Beasain y salida a las"
+      ]
+    },
+    {
+      "texto": "#DonostiaAldiriakC1 Abenduaren 21ean, Santo Tomas eguna dela eta, Donostiako Aldirietako zerbitzua indartuko da tren bereziekin. Planifikatu bidaia aldez aurretik eta kontsultatu ordutegiak renfe.com webgunean, Renferen aplikazioan eta geltokietan. // #SanSebastianC1 El 21 de diciembre, con motivo de la festividad de Santo Tomás, se reforzará el servicio de Cercanías de San Sebastián con trenes especiales. Planifica tu viaje con antelación y consulta los horarios en renfe.com, App Renfe y estaciones.",
+      "lineas": [
+        "C1",
+        "C1",
+        "C1",
+        "C1"
+      ],
+      "estaciones": []
+    },
+    {
       "texto": "ORDIZIA. 1. trenbideko igogailua zerbitzuz kanpo dago. // ORDIZIA. Ascensor de vía 1 se encuentra fuera de servicio.\r\n",
       "lineas": [],
       "estaciones": []
@@ -647,23 +624,12 @@
       "estaciones": []
     },
     {
-      "texto": "Tren 15856 Portbou 10:05 - Granollers Centre 12:07 hoy no circula debido a una incidencia técnica del propio tren. Viajeros al tren 34574 Portbou 11:24 - Granollers Centre 13:08, que efectuará las paradas del tren 15856.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 15904 Granollers Centre 07:53 - Portbou 10:16 no circula hoy debido a una incidencia técnica del propio tren. Viajeros al tren 34559 Granollers Centre 08:47 - Portbou 10:29, que efectuará las paradas del tren 15904.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Por las obras de Adif en el entorno de Montcada, la circulación de la línea R11 queda interrumpida entre Sant Andreu y Granollers Centre del 5 al 14 de diciembre. Se establece un servicio alternativo por carretera entre ambas estaciones con servicios directos y un servicio complementario entre Girona y Sant Andreu.",
+      "texto": "Circulación interrumpida entre Vilanova i la Geltrú y Gavà por obras en la estación de Castelldefels del 15 al 21 de diciembre. Servicio alternativo por carretera con autobuses directos entre Sant Vicenç de Calders y El Prat de Llobregat.",
       "lineas": [],
       "estaciones": [
-        "Sant Andreu",
-        "Granollers Centre del",
-        "ambas estaciones con servicios directos y un servicio complementario entre Girona",
-        "Sant Andreu"
+        "de Castelldefels del",
+        "Vilanova i la Geltrú",
+        "Gav"
       ]
     },
     {
@@ -672,14 +638,6 @@
       "estaciones": [
         "Fabra i Puig",
         "Montcada Bifurcació se realiza mediante los servicios de la línea R"
-      ]
-    },
-    {
-      "texto": "Por obras de Adif en el entorno de Castelldefels, del 12 de noviembre al 14 de diciembre se modifica temporalmente el servicio de la línea R2. Los trenes Granollers Centre - Castelldefels iniciarán y finalizarán su recorrido en Gavà.",
-      "lineas": [],
-      "estaciones": [
-        "- Castelldefels iniciarán",
-        "finalizarán su recorrido en Gav"
       ]
     },
     {
@@ -693,71 +651,74 @@
       ]
     },
     {
-      "texto": "Servicio ferroviario entre Lleida Pirineus - Les Borges Blanques y entre La Plana Picamoixons - Barcelona Estació de França. Servicio alternativo por carretera entre Lleida Pirineus - La Plana Picamoixons.",
+      "texto": "Servicio ferroviario entre Lleida Pirineus - Les Borges Blanques y entre La Plana Picamoixons - Sant Vicenç de Calders. Servicio alternativo por carretera entre Sant Vicenç de Calders y El Prat y entre Lleida Pirineus - La Plana Picamoixons.",
       "lineas": [],
       "estaciones": [
         "Lleida Pirineus - Les Borges Blanques",
-        "entre La Plana Picamoixons - Barcelona Estació de Fran"
+        "entre La Plana Picamoixons - Sant Vicen"
       ]
     }
   ],
   "lineas_afectadas": [
     "C1",
+    "C10",
     "C2",
     "C3",
     "C4",
+    "C4A",
+    "C4B",
     "C5",
-    "C6",
+    "C7",
     "C9"
   ],
   "estaciones_afectadas": [
-    "- Castelldefels iniciarán",
-    "Cazalla-Constantina",
+    "El Prat de Llobregat",
     "Fabra i Puig",
-    "Granollers Centre del",
+    "Gandia",
+    "Gandía",
+    "Gav",
     "Lleida Pirineus",
     "Lleida Pirineus - Les Borges Blanques",
-    "Los Boliches no es accesible temporalmente para PMR por avería de ascensor",
-    "Los Rosales",
     "Manresa",
-    "Mollet Sant Fost del",
     "Montcada Bifurcació se realiza mediante los servicios de la línea R",
-    "Sant Andreu",
-    "Sevilla Santa Justa el recorrido se realiza con trenes de la línea C",
+    "Pinar de las Rozas",
     "Terrassa Estació del Nord se realiza mediante los servicios de la línea R",
+    "Vilanova i la Geltrú",
+    "Xeraco",
     "Zarzaquemada",
-    "ambas estaciones con servicios directos y un servicio complementario entre Girona",
-    "de Alacant-Terminal con destino Murcia del Carmen",
+    "de Alacant Terminal con destino Murcia del Carmen",
     "de Albuixech",
     "de Alfafar- Benetusser paso urbano",
     "de Alfafar- Benetússer",
+    "de Beasain y salida a las",
     "de Bellavista se encuentra fuera de servicio",
     "de Carcaixent",
     "de Carcaixent para usuarios con movilidad reducida",
-    "de Castelló con destino Val",
+    "de Castelldefels del",
+    "de Chamartín",
     "de Cullera",
     "de Desertu-Barakaldo",
+    "de El Cañamo se encuentra fuera de servicio",
     "de Estadio se encuentra fuera de servicio",
     "de Guadalhorce no es accesible temporalmente para PMR por avería de ascensor",
     "de Güenes se encuentra temporalmente cerrado debido a una avería",
+    "de Irun y salida a las",
+    "de Las Rozas",
     "de Majadahonda",
     "de Nuevos Ministerios",
-    "de PALACIO DE CONGRESOS",
+    "de Parque Polvoranca",
     "de Plaza Mayor no es accesible temporalmente para PMR",
-    "de SEVILLA SANTA JUSTA",
-    "de SEVILLA SANTA JUSTA y con destino CARTUJA",
     "de San Jeronimo se encuentra fuera de servicio",
-    "de San Vicent Centre",
     "de Sueca",
     "de TORREBLANCA no es accesible temporalmente para PMR",
     "de Val",
     "de X",
+    "de Zarzaquemada con acceso desde el vestíbulo a la calle Roncal",
     "de la Colina no es accesible temporalmente para PMR por avería de ascensor",
-    "entre La Plana Picamoixons - Barcelona Estació de Fran",
-    "finalizarán su recorrido en Gav",
+    "de la Universidad-Cantoblanco",
+    "entre La Plana Picamoixons - Sant Vicen",
     "inaccesible para personas con movilidad reducida en trayectos con dirección Jerez y Chiclana",
-    "las estaciones de Los Rosales",
-    "las estaciones intermedias",
+    "las estaciones de Pitis",
     "se realizará por la plaza situada entre Av"
   ]
 }
