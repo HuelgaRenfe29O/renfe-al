@@ -1,762 +1,792 @@
 {
-  "C8A": [
+  "C2": [
     {
-      "trip_id": "1052S75005C8a",
-      "origen_viaje": "17000",
-      "destino_viaje": "10203",
-      "proxima_estacion": "10100"
-    },
-    {
-      "trip_id": "1052S75008C8a",
-      "origen_viaje": "10203",
+      "trip_id": "1052S75627C2",
+      "origen_viaje": "70200",
       "destino_viaje": "17000",
-      "proxima_estacion": "10202"
+      "proxima_estacion": "70105"
     },
     {
-      "trip_id": "1052S75007C8a",
-      "origen_viaje": "17000",
-      "destino_viaje": "10203",
-      "proxima_estacion": "97201"
-    }
-  ],
-  "C3": [
+      "trip_id": "1052S75625C2",
+      "origen_viaje": "70200",
+      "destino_viaje": "17000",
+      "proxima_estacion": "70104"
+    },
     {
-      "trip_id": "1052S27015C3",
-      "origen_viaje": "60200",
+      "trip_id": "1052S75623C2",
+      "origen_viaje": "70200",
       "destino_viaje": "17000",
       "proxima_estacion": "17000"
     },
     {
-      "trip_id": "1052S35120C3",
+      "trip_id": "1052S75622C2",
       "origen_viaje": "17000",
-      "destino_viaje": "60200",
+      "destino_viaje": "70200",
       "proxima_estacion": "18002"
     },
     {
-      "trip_id": "1052S27022C3",
+      "trip_id": "1052S75620C2",
       "origen_viaje": "17000",
-      "destino_viaje": "60200",
+      "destino_viaje": "70200",
+      "proxima_estacion": "70100"
+    },
+    {
+      "trip_id": "1052S75518C2",
+      "origen_viaje": "17000",
+      "destino_viaje": "70200",
       "proxima_estacion": "18002"
     },
     {
-      "trip_id": "1052S27023C3",
-      "origen_viaje": "60200",
+      "trip_id": "1052S75517C2",
+      "origen_viaje": "70200",
       "destino_viaje": "17000",
-      "proxima_estacion": "60105"
+      "proxima_estacion": "70105"
     },
     {
-      "trip_id": "1052S27024C3",
+      "trip_id": "1052S75516C2",
       "origen_viaje": "17000",
-      "destino_viaje": "60200",
-      "proxima_estacion": "18002"
+      "destino_viaje": "70200",
+      "proxima_estacion": "70112"
     },
     {
-      "trip_id": "1052S27021C3",
-      "origen_viaje": "60200",
+      "trip_id": "1052S75515C2",
+      "origen_viaje": "70200",
       "destino_viaje": "17000",
-      "proxima_estacion": "60105"
-    },
-    {
-      "trip_id": "1052S27018C3",
-      "origen_viaje": "17000",
-      "destino_viaje": "60200",
-      "proxima_estacion": "60107"
-    },
-    {
-      "trip_id": "1052S27019C3",
-      "origen_viaje": "60200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "60103"
-    },
-    {
-      "trip_id": "1052S27016C3",
-      "origen_viaje": "17000",
-      "destino_viaje": "60200",
-      "proxima_estacion": "60105"
-    },
-    {
-      "trip_id": "1052S27017C3",
-      "origen_viaje": "60200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "18000"
+      "proxima_estacion": "70100"
     }
   ],
   "C5": [
     {
-      "trip_id": "1052S76415C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35606"
-    },
-    {
-      "trip_id": "1052S76417C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35601"
-    },
-    {
-      "trip_id": "1052S76419C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35608"
-    },
-    {
-      "trip_id": "1052S77010C5",
-      "origen_viaje": "37001",
-      "destino_viaje": "35002",
-      "proxima_estacion": "35001"
-    },
-    {
-      "trip_id": "1052S77011C5",
-      "origen_viaje": "35002",
-      "destino_viaje": "37001",
-      "proxima_estacion": "35010"
-    },
-    {
-      "trip_id": "1052S77012C5",
-      "origen_viaje": "37001",
-      "destino_viaje": "35002",
-      "proxima_estacion": "35009"
-    },
-    {
-      "trip_id": "1052S77013C5",
-      "origen_viaje": "35002",
-      "destino_viaje": "37001",
-      "proxima_estacion": "35010"
-    },
-    {
-      "trip_id": "1052S77014C5",
-      "origen_viaje": "37001",
-      "destino_viaje": "35002",
-      "proxima_estacion": "35009"
-    },
-    {
-      "trip_id": "1052S77015C5",
-      "origen_viaje": "35002",
-      "destino_viaje": "37001",
-      "proxima_estacion": "35010"
-    },
-    {
-      "trip_id": "1052S77016C5",
-      "origen_viaje": "37001",
-      "destino_viaje": "35002",
-      "proxima_estacion": "35009"
-    },
-    {
-      "trip_id": "1052S76432C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35606"
-    },
-    {
-      "trip_id": "1052S76434C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35606"
-    },
-    {
-      "trip_id": "1052S76436C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35606"
-    },
-    {
-      "trip_id": "1052S76708C5",
+      "trip_id": "1052S76740C5",
       "origen_viaje": "37001",
       "destino_viaje": "35012",
       "proxima_estacion": "35009"
     },
     {
-      "trip_id": "1052S76711C5",
+      "trip_id": "1052S76742C5",
+      "origen_viaje": "37001",
+      "destino_viaje": "35012",
+      "proxima_estacion": "35009"
+    },
+    {
+      "trip_id": "1052S76500C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35606"
+    },
+    {
+      "trip_id": "1052S76501C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35609"
+    },
+    {
+      "trip_id": "1052S76744C5",
+      "origen_viaje": "37001",
+      "destino_viaje": "35012",
+      "proxima_estacion": "35009"
+    },
+    {
+      "trip_id": "1052S76502C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35606"
+    },
+    {
+      "trip_id": "1052S76503C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35609"
+    },
+    {
+      "trip_id": "1052S76504C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35606"
+    },
+    {
+      "trip_id": "1052S76747C5",
       "origen_viaje": "35012",
       "destino_viaje": "37001",
       "proxima_estacion": "35001"
     },
     {
-      "trip_id": "1052S77009C5",
+      "trip_id": "1052S76506C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35606"
+    },
+    {
+      "trip_id": "1052S76749C5",
+      "origen_viaje": "35012",
+      "destino_viaje": "37001",
+      "proxima_estacion": "35002"
+    },
+    {
+      "trip_id": "1052S76508C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35606"
+    },
+    {
+      "trip_id": "1052S76738C5",
+      "origen_viaje": "37001",
+      "destino_viaje": "35012",
+      "proxima_estacion": "35010"
+    },
+    {
+      "trip_id": "1052S76489C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35601"
+    },
+    {
+      "trip_id": "1052S77045C5",
       "origen_viaje": "35002",
       "destino_viaje": "37001",
       "proxima_estacion": "37001"
     },
     {
-      "trip_id": "1052S76713C5",
+      "trip_id": "1052S77046C5",
+      "origen_viaje": "37001",
+      "destino_viaje": "35002",
+      "proxima_estacion": "35001"
+    },
+    {
+      "trip_id": "1052S77047C5",
+      "origen_viaje": "35002",
+      "destino_viaje": "37001",
+      "proxima_estacion": "35010"
+    },
+    {
+      "trip_id": "1052S76751C5",
       "origen_viaje": "35012",
       "destino_viaje": "37001",
       "proxima_estacion": "35002"
     },
     {
-      "trip_id": "1052S76715C5",
+      "trip_id": "1052S77048C5",
+      "origen_viaje": "37001",
+      "destino_viaje": "35002",
+      "proxima_estacion": "35009"
+    },
+    {
+      "trip_id": "1052S77049C5",
+      "origen_viaje": "35002",
+      "destino_viaje": "37001",
+      "proxima_estacion": "35010"
+    },
+    {
+      "trip_id": "1052S76753C5",
       "origen_viaje": "35012",
       "destino_viaje": "37001",
       "proxima_estacion": "35002"
     },
     {
-      "trip_id": "1052S76717C5",
-      "origen_viaje": "35012",
+      "trip_id": "1052S77050C5",
+      "origen_viaje": "37001",
+      "destino_viaje": "35002",
+      "proxima_estacion": "35009"
+    },
+    {
+      "trip_id": "1052S77051C5",
+      "origen_viaje": "35002",
       "destino_viaje": "37001",
-      "proxima_estacion": "35002"
+      "proxima_estacion": "35010"
     },
     {
-      "trip_id": "1052S76430C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35606"
+      "trip_id": "1052S77052C5",
+      "origen_viaje": "37001",
+      "destino_viaje": "35002",
+      "proxima_estacion": "35009"
     },
     {
-      "trip_id": "1052S76431C5",
+      "trip_id": "1052S76487C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35610"
+    },
+    {
+      "trip_id": "1052S76491C5",
       "origen_viaje": "18000",
       "destino_viaje": "35607",
       "proxima_estacion": "35609"
     },
     {
-      "trip_id": "1052S76420C5",
+      "trip_id": "1052S76492C5",
       "origen_viaje": "35607",
       "destino_viaje": "18000",
+      "proxima_estacion": "35608"
+    },
+    {
+      "trip_id": "1052S76493C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35609"
+    },
+    {
+      "trip_id": "1052S76494C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35602"
+    },
+    {
+      "trip_id": "1052S76495C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35609"
+    },
+    {
+      "trip_id": "1052S76496C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35606"
+    },
+    {
+      "trip_id": "1052S76497C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35609"
+    },
+    {
+      "trip_id": "1052S76498C5",
+      "origen_viaje": "35607",
+      "destino_viaje": "18000",
+      "proxima_estacion": "35606"
+    },
+    {
+      "trip_id": "1052S76499C5",
+      "origen_viaje": "18000",
+      "destino_viaje": "35607",
+      "proxima_estacion": "35609"
+    }
+  ],
+  "C3": [
+    {
+      "trip_id": "1052S27047C3",
+      "origen_viaje": "60200",
+      "destino_viaje": "17000",
+      "proxima_estacion": "60103"
+    },
+    {
+      "trip_id": "1052S27048C3",
+      "origen_viaje": "17000",
+      "destino_viaje": "60200",
+      "proxima_estacion": "18002"
+    },
+    {
+      "trip_id": "1052S27045C3",
+      "origen_viaje": "60200",
+      "destino_viaje": "17000",
       "proxima_estacion": "18000"
     },
     {
-      "trip_id": "1052S76421C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35609"
-    },
-    {
-      "trip_id": "1052S76422C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35601"
-    },
-    {
-      "trip_id": "1052S76423C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35609"
-    },
-    {
-      "trip_id": "1052S76424C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35605"
-    },
-    {
-      "trip_id": "1052S76425C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35609"
-    },
-    {
-      "trip_id": "1052S76426C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35606"
-    },
-    {
-      "trip_id": "1052S76427C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35609"
-    },
-    {
-      "trip_id": "1052S76702C5",
-      "origen_viaje": "37001",
-      "destino_viaje": "35012",
-      "proxima_estacion": "35012"
-    },
-    {
-      "trip_id": "1052S76428C5",
-      "origen_viaje": "35607",
-      "destino_viaje": "18000",
-      "proxima_estacion": "35606"
-    },
-    {
-      "trip_id": "1052S76429C5",
-      "origen_viaje": "18000",
-      "destino_viaje": "35607",
-      "proxima_estacion": "35609"
-    },
-    {
-      "trip_id": "1052S76704C5",
-      "origen_viaje": "37001",
-      "destino_viaje": "35012",
-      "proxima_estacion": "35009"
-    },
-    {
-      "trip_id": "1052S76706C5",
-      "origen_viaje": "37001",
-      "destino_viaje": "35012",
-      "proxima_estacion": "35009"
-    }
-  ],
-  "C8B": [
-    {
-      "trip_id": "1052S27605C8b",
+      "trip_id": "1052S27046C3",
       "origen_viaje": "17000",
-      "destino_viaje": "12006",
-      "proxima_estacion": "12002"
+      "destino_viaje": "60200",
+      "proxima_estacion": "60100"
     },
     {
-      "trip_id": "1052S27612C8b",
-      "origen_viaje": "12006",
-      "destino_viaje": "17000",
-      "proxima_estacion": "12005"
-    },
-    {
-      "trip_id": "1052S17123C8b",
-      "origen_viaje": "12006",
-      "destino_viaje": "12006",
-      "proxima_estacion": "12006"
-    },
-    {
-      "trip_id": "1052S27609C8b",
+      "trip_id": "1052S27052C3",
       "origen_viaje": "17000",
-      "destino_viaje": "12006",
-      "proxima_estacion": "97201"
+      "destino_viaje": "60200",
+      "proxima_estacion": "18002"
     },
     {
-      "trip_id": "1052S27610C8b",
-      "origen_viaje": "12006",
+      "trip_id": "1052S27053C3",
+      "origen_viaje": "60200",
       "destino_viaje": "17000",
-      "proxima_estacion": "10101"
-    }
-  ],
-  "C2": [
+      "proxima_estacion": "60105"
+    },
     {
-      "trip_id": "1052S75609C2",
-      "origen_viaje": "70200",
+      "trip_id": "1052S27050C3",
+      "origen_viaje": "17000",
+      "destino_viaje": "60200",
+      "proxima_estacion": "18002"
+    },
+    {
+      "trip_id": "1052S27051C3",
+      "origen_viaje": "60200",
+      "destino_viaje": "17000",
+      "proxima_estacion": "60105"
+    },
+    {
+      "trip_id": "1052S27049C3",
+      "origen_viaje": "60200",
+      "destino_viaje": "17000",
+      "proxima_estacion": "60105"
+    },
+    {
+      "trip_id": "1052S27043C3",
+      "origen_viaje": "60200",
       "destino_viaje": "17000",
       "proxima_estacion": "17000"
     },
     {
-      "trip_id": "1052S75608C2",
+      "trip_id": "1052S27044C3",
       "origen_viaje": "17000",
-      "destino_viaje": "70200",
-      "proxima_estacion": "18002"
+      "destino_viaje": "60200",
+      "proxima_estacion": "60103"
     },
     {
-      "trip_id": "1052S75507C2",
-      "origen_viaje": "70200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "70105"
-    },
-    {
-      "trip_id": "1052S75505C2",
-      "origen_viaje": "70200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "70100"
-    },
-    {
-      "trip_id": "1052S75606C2",
+      "trip_id": "1052S27042C3",
       "origen_viaje": "17000",
-      "destino_viaje": "70200",
-      "proxima_estacion": "70108"
-    },
-    {
-      "trip_id": "1052S75604C2",
-      "origen_viaje": "17000",
-      "destino_viaje": "70200",
-      "proxima_estacion": "70104"
-    },
-    {
-      "trip_id": "1052S75613C2",
-      "origen_viaje": "70200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "70105"
-    },
-    {
-      "trip_id": "1052S75611C2",
-      "origen_viaje": "70200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "70107"
-    },
-    {
-      "trip_id": "1052S75610C2",
-      "origen_viaje": "17000",
-      "destino_viaje": "70200",
-      "proxima_estacion": "18002"
-    }
-  ],
-  "C1": [
-    {
-      "trip_id": "1052S19827C1",
-      "origen_viaje": "98305",
-      "destino_viaje": "17000",
-      "proxima_estacion": "17000"
-    },
-    {
-      "trip_id": "1052S19826C1",
-      "origen_viaje": "17000",
-      "destino_viaje": "98305",
-      "proxima_estacion": "98003"
-    },
-    {
-      "trip_id": "1052S19829C1",
-      "origen_viaje": "98305",
-      "destino_viaje": "17000",
-      "proxima_estacion": "98304"
-    },
-    {
-      "trip_id": "1052S19828C1",
-      "origen_viaje": "17000",
-      "destino_viaje": "98305",
-      "proxima_estacion": "98003"
-    },
-    {
-      "trip_id": "1052S19824C1",
-      "origen_viaje": "17000",
-      "destino_viaje": "98305",
-      "proxima_estacion": "98304"
-    },
-    {
-      "trip_id": "1052S19830C1",
-      "origen_viaje": "17000",
-      "destino_viaje": "98305",
-      "proxima_estacion": "98003"
-    },
-    {
-      "trip_id": "1052S19832C1",
-      "origen_viaje": "17000",
-      "destino_viaje": "98305",
-      "proxima_estacion": "98003"
-    },
-    {
-      "trip_id": "1052S19831C1",
-      "origen_viaje": "98305",
-      "destino_viaje": "17000",
-      "proxima_estacion": "98304"
-    },
-    {
-      "trip_id": "1052S19833C1",
-      "origen_viaje": "98305",
-      "destino_viaje": "17000",
-      "proxima_estacion": "98304"
-    },
-    {
-      "trip_id": "1052S19835C1",
-      "origen_viaje": "98305",
-      "destino_viaje": "17000",
-      "proxima_estacion": "98304"
+      "destino_viaje": "60200",
+      "proxima_estacion": "60200"
     }
   ],
   "C9": [
     {
-      "trip_id": "1052S80681C9",
+      "trip_id": "1052S80688C9",
+      "origen_viaje": "12023",
+      "destino_viaje": "12006",
+      "proxima_estacion": "12020"
+    },
+    {
+      "trip_id": "1052S80691C9",
       "origen_viaje": "12006",
       "destino_viaje": "12023",
       "proxima_estacion": "12020"
     }
   ],
-  "C7": [
+  "C4B": [
     {
-      "trip_id": "1052S75816C7",
-      "origen_viaje": "10000",
-      "destino_viaje": "70103",
-      "proxima_estacion": "10001"
-    },
-    {
-      "trip_id": "1052S75814C7",
-      "origen_viaje": "10000",
-      "destino_viaje": "70103",
-      "proxima_estacion": "97100"
-    },
-    {
-      "trip_id": "1052S75812C7",
-      "origen_viaje": "10000",
-      "destino_viaje": "70103",
-      "proxima_estacion": "18000"
-    },
-    {
-      "trip_id": "1052S75810C7",
-      "origen_viaje": "10000",
-      "destino_viaje": "70103",
-      "proxima_estacion": "70101"
-    },
-    {
-      "trip_id": "1052S75819C7",
-      "origen_viaje": "70103",
-      "destino_viaje": "10000",
-      "proxima_estacion": "97200"
-    },
-    {
-      "trip_id": "1052S75818C7",
-      "origen_viaje": "10000",
-      "destino_viaje": "70103",
-      "proxima_estacion": "10001"
-    },
-    {
-      "trip_id": "1052S75817C7",
-      "origen_viaje": "70103",
-      "destino_viaje": "10000",
-      "proxima_estacion": "10000"
-    },
-    {
-      "trip_id": "1052S75827C7",
-      "origen_viaje": "70103",
-      "destino_viaje": "10000",
-      "proxima_estacion": "70111"
-    },
-    {
-      "trip_id": "1052S75825C7",
-      "origen_viaje": "70103",
-      "destino_viaje": "10000",
-      "proxima_estacion": "70111"
-    },
-    {
-      "trip_id": "1052S75823C7",
-      "origen_viaje": "70103",
-      "destino_viaje": "10000",
-      "proxima_estacion": "70112"
-    },
-    {
-      "trip_id": "1052S75821C7",
-      "origen_viaje": "70103",
-      "destino_viaje": "10000",
-      "proxima_estacion": "70002"
-    },
-    {
-      "trip_id": "1052S75820C7",
-      "origen_viaje": "10000",
-      "destino_viaje": "70103",
-      "proxima_estacion": "10001"
-    }
-  ],
-  "C4A": [
-    {
-      "trip_id": "1052S27227C4a",
+      "trip_id": "1052S27469C4b",
       "origen_viaje": "37012",
-      "destino_viaje": "19003",
-      "proxima_estacion": "60100"
+      "destino_viaje": "17005",
+      "proxima_estacion": "37011"
     },
     {
-      "trip_id": "1052S27228C4a",
-      "origen_viaje": "19003",
+      "trip_id": "1052S27467C4b",
+      "origen_viaje": "37012",
+      "destino_viaje": "17005",
+      "proxima_estacion": "37011"
+    },
+    {
+      "trip_id": "1052S27462C4b",
+      "origen_viaje": "17005",
+      "destino_viaje": "37012",
+      "proxima_estacion": "17004"
+    },
+    {
+      "trip_id": "1052S27458C4b",
+      "origen_viaje": "17005",
+      "destino_viaje": "37012",
+      "proxima_estacion": "17004"
+    },
+    {
+      "trip_id": "1052S27460C4b",
+      "origen_viaje": "17005",
+      "destino_viaje": "37012",
+      "proxima_estacion": "17004"
+    },
+    {
+      "trip_id": "1052S27459C4b",
+      "origen_viaje": "37012",
+      "destino_viaje": "17005",
+      "proxima_estacion": "17009"
+    },
+    {
+      "trip_id": "1052S27463C4b",
+      "origen_viaje": "37012",
+      "destino_viaje": "17005",
+      "proxima_estacion": "18101"
+    },
+    {
+      "trip_id": "1052S27464C4b",
+      "origen_viaje": "17005",
+      "destino_viaje": "37012",
+      "proxima_estacion": "17004"
+    },
+    {
+      "trip_id": "1052S27456C4b",
+      "origen_viaje": "17005",
       "destino_viaje": "37012",
       "proxima_estacion": "17001"
     },
     {
-      "trip_id": "1052S27225C4a",
-      "origen_viaje": "37012",
-      "destino_viaje": "19003",
-      "proxima_estacion": "17001"
-    },
-    {
-      "trip_id": "1052S27226C4a",
-      "origen_viaje": "19003",
+      "trip_id": "1052S27454C4b",
+      "origen_viaje": "17005",
       "destino_viaje": "37012",
       "proxima_estacion": "60100"
     },
     {
-      "trip_id": "1052S27229C4a",
-      "origen_viaje": "37012",
-      "destino_viaje": "19003",
-      "proxima_estacion": "37011"
-    },
-    {
-      "trip_id": "1052S27235C4a",
-      "origen_viaje": "37012",
-      "destino_viaje": "19003",
-      "proxima_estacion": "37011"
-    },
-    {
-      "trip_id": "1052S27224C4a",
-      "origen_viaje": "19003",
+      "trip_id": "1052S27452C4b",
+      "origen_viaje": "17005",
       "destino_viaje": "37012",
       "proxima_estacion": "37002"
     },
     {
-      "trip_id": "1052S27232C4a",
-      "origen_viaje": "19003",
-      "destino_viaje": "37012",
-      "proxima_estacion": "19002"
-    },
-    {
-      "trip_id": "1052S27233C4a",
+      "trip_id": "1052S27471C4b",
       "origen_viaje": "37012",
-      "destino_viaje": "19003",
+      "destino_viaje": "17005",
       "proxima_estacion": "37011"
+    }
+  ],
+  "C8B": [
+    {
+      "trip_id": "1052S27623C8b",
+      "origen_viaje": "17000",
+      "destino_viaje": "12006",
+      "proxima_estacion": "97201"
     },
     {
-      "trip_id": "1052S27230C4a",
-      "origen_viaje": "19003",
-      "destino_viaje": "37012",
-      "proxima_estacion": "19002"
+      "trip_id": "1052S27624C8b",
+      "origen_viaje": "12006",
+      "destino_viaje": "17000",
+      "proxima_estacion": "12005"
     },
     {
-      "trip_id": "1052S27231C4a",
-      "origen_viaje": "37012",
-      "destino_viaje": "19003",
-      "proxima_estacion": "37011"
+      "trip_id": "1052S27619C8b",
+      "origen_viaje": "17000",
+      "destino_viaje": "12006",
+      "proxima_estacion": "12002"
     },
     {
-      "trip_id": "1052S27234C4a",
-      "origen_viaje": "19003",
-      "destino_viaje": "37012",
-      "proxima_estacion": "19002"
+      "trip_id": "1052S27622C8b",
+      "origen_viaje": "12006",
+      "destino_viaje": "17000",
+      "proxima_estacion": "10101"
+    }
+  ],
+  "C8A": [
+    {
+      "trip_id": "1052S75019C8a",
+      "origen_viaje": "17000",
+      "destino_viaje": "10203",
+      "proxima_estacion": "97201"
+    },
+    {
+      "trip_id": "1052S75018C8a",
+      "origen_viaje": "10203",
+      "destino_viaje": "17000",
+      "proxima_estacion": "97200"
+    },
+    {
+      "trip_id": "1052S75017C8a",
+      "origen_viaje": "17000",
+      "destino_viaje": "10203",
+      "proxima_estacion": "10103"
+    },
+    {
+      "trip_id": "1052S17161C8a",
+      "origen_viaje": "10203",
+      "destino_viaje": "10206",
+      "proxima_estacion": "10204"
+    },
+    {
+      "trip_id": "1052S75020C8a",
+      "origen_viaje": "10203",
+      "destino_viaje": "17000",
+      "proxima_estacion": "10202"
     }
   ],
   "C10": [
     {
-      "trip_id": "1052S75118C10",
+      "trip_id": "1052S75138C10",
       "origen_viaje": "10200",
       "destino_viaje": "17000",
-      "proxima_estacion": "10104"
+      "proxima_estacion": "10001"
     },
     {
-      "trip_id": "1052S75116C10",
+      "trip_id": "1052S75340C10",
+      "origen_viaje": "17000",
+      "destino_viaje": "10100",
+      "proxima_estacion": "18002"
+    },
+    {
+      "trip_id": "1052S75136C10",
       "origen_viaje": "10200",
       "destino_viaje": "17000",
-      "proxima_estacion": "10104"
+      "proxima_estacion": "18000"
     },
     {
-      "trip_id": "1052S75114C10",
-      "origen_viaje": "10200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "10010"
+      "trip_id": "1052S75238C10",
+      "origen_viaje": "17000",
+      "destino_viaje": "10200",
+      "proxima_estacion": "18002"
     },
     {
-      "trip_id": "1052S75112C10",
-      "origen_viaje": "10200",
-      "destino_viaje": "17000",
-      "proxima_estacion": "18003"
+      "trip_id": "1052S75236C10",
+      "origen_viaje": "17000",
+      "destino_viaje": "10200",
+      "proxima_estacion": "18002"
     },
     {
-      "trip_id": "1052S75208C10",
+      "trip_id": "1052S75234C10",
+      "origen_viaje": "17000",
+      "destino_viaje": "10200",
+      "proxima_estacion": "10002"
+    },
+    {
+      "trip_id": "1052S75232C10",
       "origen_viaje": "17000",
       "destino_viaje": "10200",
       "proxima_estacion": "10200"
     },
     {
-      "trip_id": "1052S75316C10",
+      "trip_id": "1052S75240C10",
+      "origen_viaje": "17000",
+      "destino_viaje": "10200",
+      "proxima_estacion": "18002"
+    },
+    {
+      "trip_id": "1052S75142C10",
+      "origen_viaje": "10200",
+      "destino_viaje": "17000",
+      "proxima_estacion": "10104"
+    },
+    {
+      "trip_id": "1052S75140C10",
+      "origen_viaje": "10200",
+      "destino_viaje": "17000",
+      "proxima_estacion": "10104"
+    },
+    {
+      "trip_id": "1052S75338C10",
       "origen_viaje": "17000",
       "destino_viaje": "10100",
       "proxima_estacion": "18002"
     },
     {
-      "trip_id": "1052S75314C10",
-      "origen_viaje": "17000",
-      "destino_viaje": "10100",
-      "proxima_estacion": "18002"
-    },
-    {
-      "trip_id": "1052S75313C10",
+      "trip_id": "1052S75337C10",
       "origen_viaje": "10100",
       "destino_viaje": "17000",
       "proxima_estacion": "10005"
     },
     {
-      "trip_id": "1052S75312C10",
+      "trip_id": "1052S75336C10",
       "origen_viaje": "17000",
       "destino_viaje": "10100",
       "proxima_estacion": "18003"
     },
     {
-      "trip_id": "1052S75311C10",
+      "trip_id": "1052S75335C10",
       "origen_viaje": "10100",
       "destino_viaje": "17000",
       "proxima_estacion": "10005"
     },
     {
-      "trip_id": "1052S75309C10",
+      "trip_id": "1052S75334C10",
+      "origen_viaje": "17000",
+      "destino_viaje": "10100",
+      "proxima_estacion": "10100"
+    },
+    {
+      "trip_id": "1052S75333C10",
       "origen_viaje": "10100",
       "destino_viaje": "17000",
-      "proxima_estacion": "18005"
+      "proxima_estacion": "10000"
     },
     {
-      "trip_id": "1052S75216C10",
-      "origen_viaje": "17000",
-      "destino_viaje": "10200",
-      "proxima_estacion": "18002"
-    },
-    {
-      "trip_id": "1052S75214C10",
-      "origen_viaje": "17000",
-      "destino_viaje": "10200",
-      "proxima_estacion": "18002"
-    },
-    {
-      "trip_id": "1052S75212C10",
-      "origen_viaje": "17000",
-      "destino_viaje": "10200",
-      "proxima_estacion": "18001"
-    },
-    {
-      "trip_id": "1052S75210C10",
-      "origen_viaje": "17000",
-      "destino_viaje": "10200",
-      "proxima_estacion": "10001"
+      "trip_id": "1052S75331C10",
+      "origen_viaje": "10100",
+      "destino_viaje": "17000",
+      "proxima_estacion": "17000"
     }
   ],
-  "C4B": [
+  "C4A": [
     {
-      "trip_id": "1052S27422C4b",
-      "origen_viaje": "17005",
+      "trip_id": "1052S27265C4a",
+      "origen_viaje": "37012",
+      "destino_viaje": "19003",
+      "proxima_estacion": "37011"
+    },
+    {
+      "trip_id": "1052S27266C4a",
+      "origen_viaje": "19003",
       "destino_viaje": "37012",
+      "proxima_estacion": "19002"
+    },
+    {
+      "trip_id": "1052S27260C4a",
+      "origen_viaje": "19003",
+      "destino_viaje": "37012",
+      "proxima_estacion": "37010"
+    },
+    {
+      "trip_id": "1052S27270C4a",
+      "origen_viaje": "19003",
+      "destino_viaje": "37012",
+      "proxima_estacion": "19002"
+    },
+    {
+      "trip_id": "1052S27271C4a",
+      "origen_viaje": "37012",
+      "destino_viaje": "19003",
+      "proxima_estacion": "37011"
+    },
+    {
+      "trip_id": "1052S27269C4a",
+      "origen_viaje": "37012",
+      "destino_viaje": "19003",
+      "proxima_estacion": "37011"
+    },
+    {
+      "trip_id": "1052S27263C4a",
+      "origen_viaje": "37012",
+      "destino_viaje": "19003",
+      "proxima_estacion": "37002"
+    },
+    {
+      "trip_id": "1052S27261C4a",
+      "origen_viaje": "37012",
+      "destino_viaje": "19003",
+      "proxima_estacion": "18002"
+    },
+    {
+      "trip_id": "1052S27262C4a",
+      "origen_viaje": "19003",
+      "destino_viaje": "37012",
+      "proxima_estacion": "18002"
+    },
+    {
+      "trip_id": "1052S27267C4a",
+      "origen_viaje": "37012",
+      "destino_viaje": "19003",
+      "proxima_estacion": "37011"
+    },
+    {
+      "trip_id": "1052S27259C4a",
+      "origen_viaje": "37012",
+      "destino_viaje": "19003",
       "proxima_estacion": "17009"
     },
     {
-      "trip_id": "1052S27420C4b",
-      "origen_viaje": "17005",
+      "trip_id": "1052S27268C4a",
+      "origen_viaje": "19003",
       "destino_viaje": "37012",
-      "proxima_estacion": "18101"
+      "proxima_estacion": "19002"
+    }
+  ],
+  "C7": [
+    {
+      "trip_id": "1052S75849C7",
+      "origen_viaje": "70103",
+      "destino_viaje": "10000",
+      "proxima_estacion": "70111"
     },
     {
-      "trip_id": "1052S27435C4b",
-      "origen_viaje": "37012",
-      "destino_viaje": "17005",
-      "proxima_estacion": "37011"
+      "trip_id": "1052S75838C7",
+      "origen_viaje": "10000",
+      "destino_viaje": "70103",
+      "proxima_estacion": "97100"
     },
     {
-      "trip_id": "1052S27433C4b",
-      "origen_viaje": "37012",
-      "destino_viaje": "17005",
-      "proxima_estacion": "37011"
+      "trip_id": "1052S75836C7",
+      "origen_viaje": "10000",
+      "destino_viaje": "70103",
+      "proxima_estacion": "70002"
     },
     {
-      "trip_id": "1052S27431C4b",
-      "origen_viaje": "37012",
-      "destino_viaje": "17005",
-      "proxima_estacion": "37011"
+      "trip_id": "1052S75834C7",
+      "origen_viaje": "10000",
+      "destino_viaje": "70103",
+      "proxima_estacion": "70102"
     },
     {
-      "trip_id": "1052S27425C4b",
-      "origen_viaje": "37012",
-      "destino_viaje": "17005",
-      "proxima_estacion": "17003"
+      "trip_id": "1052S75847C7",
+      "origen_viaje": "70103",
+      "destino_viaje": "10000",
+      "proxima_estacion": "70111"
     },
     {
-      "trip_id": "1052S27426C4b",
-      "origen_viaje": "17005",
-      "destino_viaje": "37012",
-      "proxima_estacion": "17004"
+      "trip_id": "1052S75845C7",
+      "origen_viaje": "70103",
+      "destino_viaje": "10000",
+      "proxima_estacion": "70002"
     },
     {
-      "trip_id": "1052S27424C4b",
-      "origen_viaje": "17005",
-      "destino_viaje": "37012",
-      "proxima_estacion": "17004"
+      "trip_id": "1052S75843C7",
+      "origen_viaje": "70103",
+      "destino_viaje": "10000",
+      "proxima_estacion": "97200"
     },
     {
-      "trip_id": "1052S27429C4b",
-      "origen_viaje": "37012",
-      "destino_viaje": "17005",
-      "proxima_estacion": "37010"
+      "trip_id": "1052S75842C7",
+      "origen_viaje": "10000",
+      "destino_viaje": "70103",
+      "proxima_estacion": "10001"
     },
     {
-      "trip_id": "1052S27427C4b",
-      "origen_viaje": "37012",
-      "destino_viaje": "17005",
-      "proxima_estacion": "18000"
+      "trip_id": "1052S75841C7",
+      "origen_viaje": "70103",
+      "destino_viaje": "10000",
+      "proxima_estacion": "10001"
     },
     {
-      "trip_id": "1052S27428C4b",
-      "origen_viaje": "17005",
-      "destino_viaje": "37012",
-      "proxima_estacion": "17004"
+      "trip_id": "1052S75840C7",
+      "origen_viaje": "10000",
+      "destino_viaje": "70103",
+      "proxima_estacion": "10001"
     },
     {
-      "trip_id": "1052S27418C4b",
-      "origen_viaje": "17005",
-      "destino_viaje": "37012",
-      "proxima_estacion": "37010"
+      "trip_id": "1052S75851C7",
+      "origen_viaje": "70103",
+      "destino_viaje": "10000",
+      "proxima_estacion": "70111"
+    }
+  ],
+  "C1": [
+    {
+      "trip_id": "1052S19881C1",
+      "origen_viaje": "98305",
+      "destino_viaje": "17000",
+      "proxima_estacion": "98304"
+    },
+    {
+      "trip_id": "1052S19880C1",
+      "origen_viaje": "17000",
+      "destino_viaje": "98305",
+      "proxima_estacion": "98003"
+    },
+    {
+      "trip_id": "1052S19883C1",
+      "origen_viaje": "98305",
+      "destino_viaje": "17000",
+      "proxima_estacion": "98304"
+    },
+    {
+      "trip_id": "1052S19874C1",
+      "origen_viaje": "17000",
+      "destino_viaje": "98305",
+      "proxima_estacion": "98003"
+    },
+    {
+      "trip_id": "1052S19876C1",
+      "origen_viaje": "17000",
+      "destino_viaje": "98305",
+      "proxima_estacion": "98003"
+    },
+    {
+      "trip_id": "1052S19875C1",
+      "origen_viaje": "98305",
+      "destino_viaje": "17000",
+      "proxima_estacion": "17000"
+    },
+    {
+      "trip_id": "1052S19872C1",
+      "origen_viaje": "17000",
+      "destino_viaje": "98305",
+      "proxima_estacion": "98304"
+    },
+    {
+      "trip_id": "1052S19878C1",
+      "origen_viaje": "17000",
+      "destino_viaje": "98305",
+      "proxima_estacion": "98003"
+    },
+    {
+      "trip_id": "1052S19877C1",
+      "origen_viaje": "98305",
+      "destino_viaje": "17000",
+      "proxima_estacion": "98304"
+    },
+    {
+      "trip_id": "1052S19879C1",
+      "origen_viaje": "98305",
+      "destino_viaje": "17000",
+      "proxima_estacion": "98304"
     }
   ]
 }
