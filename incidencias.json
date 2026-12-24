@@ -129,18 +129,6 @@
       ]
     },
     {
-      "texto": "Línea C-1. Tren con salida a las 22:32h de la estación de CÁDIZ y con destino JEREZ DE LA FRONTERA, efectuará su salida con unos minutos de demora. Incidencia causada por el tren precedente. ",
-      "lineas": [
-        "C1",
-        "C1",
-        "C1",
-        "C1"
-      ],
-      "estaciones": [
-        "de CÁDIZ y con destino JEREZ DE LA FRONTERA"
-      ]
-    },
-    {
       "texto": "Ascensor vía 6 de la estación de Las Aletas se encuentra fuera de servicio. Estación inaccesible para personas con movilidad reducida. Disculpen las molestias.",
       "lineas": [],
       "estaciones": [
@@ -441,24 +429,6 @@
       "estaciones": []
     },
     {
-      "texto": "Tren 77325 La Garriga 17:16 h- Ripoll 18:35 h,excepcionalmente, no circula en el día de hoy, a causa de una incidencia operativa. Próximo tren 18:12 h.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Circulación normalizada.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Circulación ferroviaria restablecida entre Ripoll y Puigcerdà/La Tor de Querol, una vez resuelta la incidencia en la infraestructura por caída de árbol.",
-      "lineas": [],
-      "estaciones": [
-        "Ripoll",
-        "Puigcerd"
-      ]
-    },
-    {
       "texto": "Sin servicio ferroviario por obras en el entorno de Montcada Bifurcació. El trayecto entre Fabra i Puig y Montcada Bifurcació se realiza mediante los servicios de la línea R4. Servicio alternativo por carretera entre Cerdanyola del Vallès y Cerdanyola Universitat.",
       "lineas": [],
       "estaciones": [
@@ -628,66 +598,6 @@
       "estaciones": []
     },
     {
-      "texto": "Tren 18055 Barcelona-Est. de França 19:15 h- Tortosa 22:12 h, circula con una demora de 30 minutos a su paso por Vilanova, a causa de una incidencia en la infraestructura.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 15047 Barcelona-Est. de França 19:12 h- La Plana- Picamoixons 20:55 h, circula con una demora de 48 minutos, a causa de una incidencia en la infraestructura.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 18133 Barcelona-Est. de França 17:45 h- Tortosa 20:32 h, circula con una demora de 27 minutos a causa de una incidencia en la infraestructura.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 15728 Barcelona-Sants 18:16 h- Figueres 20:07 h, circula con una demora de 29 minutos, a causa de una incidencia operativa.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 30535 Barcelona-Est. de França 17:15 h- Riba-Roja D´Ebre 20:45 h, circula con una demora de 35 minutos a su paso por Castelldefels, a causa de una incidencia en la infraestructura.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 18131 Barcelona-Est. de França 16:15 h- Tortosa 19:03 h, circula con una demora de 25 minutos a su paso por Sant Vicenç de Calders, a causa de una incidencia en la infraestructura.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 17050 Reus 15:46 h- Barcelona-Est. de França 16:54 h, circula con una demora de 35 minutos,  a causa de una incidencia en la infraestructura entre Gavà y Castelldefes.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 18129 Barcelona-Est. de França 14:45 h- Tortosa 17:37 h, circula con una demora de 28 minutos, a causa de una incidencia en la infraestructura.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Circulació amb demores que poden superar els 25 minuts, a causa d'una incidència a la infraestructura entre Gavà i Castelldefels.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "A causa de una incidencia operativa, los trenes pueden permanecer detenidos, y aumentar su tiempo de recorrido al aproximarse al tramo Barcelona-Sant Andreu-La Llagosta, con afectaciones que pueden superar los 20 minutos.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Tren 15010 Reus 12:36 h- Barcelona. Est. de França 14:24 h circula con una demora de 34 minutos a su paso por Platja de Castelldefels, a causa de una incidencia en la infraestructura.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
-      "texto": "Circulación normalizada.",
-      "lineas": [],
-      "estaciones": []
-    },
-    {
       "texto": "Sin servicio ferroviario por obras en el entorno de Montcada Bifurcació. El trayecto entre Fabra i Puig y Montcada Bifurcació se realiza mediante los servicios de la línea R4. Servicio alternativo por carretera entre Cerdanyola del Vallès y Cerdanyola Universitat.",
       "lineas": [],
       "estaciones": [
@@ -732,8 +642,6 @@
     "Los Rosales",
     "Manresa",
     "Montcada Bifurcació se realiza mediante los servicios de la línea R",
-    "Puigcerd",
-    "Ripoll",
     "Sevilla Santa Justa el recorrido se realiza con trenes de la línea C",
     "Terrassa Estació del Nord se realiza mediante los servicios de la línea R",
     "Zarzaquemada",
@@ -746,7 +654,6 @@
     "de Cortadura",
     "de Cullera",
     "de Cullera para usuarios con movilidad reducida",
-    "de CÁDIZ y con destino JEREZ DE LA FRONTERA",
     "de Estadio se encuentra fuera de servicio",
     "de Guadalhorce no es accesible temporalmente para PMR por avería de ascensor",
     "de Güenes se encuentra temporalmente cerrado debido a una avería",
